@@ -38,15 +38,15 @@
 1. 本体の **Menu** ボタンを押します。下のメニューの画面（MPC の基本のメニュー）が開きます
 2. 画面の右端にある **＞** の印（赤い枠）を押します。メニューの 2 ページ目に移ります
 
-![MPC のメニューの 1 ページ目。右端の ＞ の印を赤い枠で囲んである](images/menu_page1.png)
+   ![MPC のメニューの 1 ページ目。右端の ＞ の印を赤い枠で囲んである](images/menu_page1.png)
 
 3. 2 ページ目の上の段にある **PREFERENCES**（歯車の絵）を押します
 
-![MPC のメニューの 2 ページ目。上の段に PROJECT と PREFERENCES のボタンが並ぶ](images/menu.png)
+   ![MPC のメニューの 2 ページ目。上の段に PROJECT と PREFERENCES のボタンが並ぶ](images/menu.png)
 
 4. Preferences が開くと、最初に **INFO** のタブが出ます。「MPC 3 Firmware」の下の数字が、MPC OS の版です。下の画面では 3.11.0 です
 
-![Preferences の INFO のタブ。MPC 3 Firmware の下に 3.11.0 と出ている。製造番号は消してある](images/preferences_info.png)
+   ![Preferences の INFO のタブ。MPC 3 Firmware の下に 3.11.0 と出ている。製造番号は消してある](images/preferences_info.png)
 
 画面の右下の **UPDATE** ボタンは、次の節の OS の更新で使います。
 
@@ -100,13 +100,13 @@
 1. 本体の **Menu** ボタンを押し、右端の **＞** の印で 2 ページ目に移って、**PREFERENCES** を押します（上の「1.」と同じ手順です）
 2. 左の欄を下へ送ると、**ENHANCEMENTS** が出てきます。これを押します
 
-![Preferences の左の欄を下へ送ったところ。下から 2 番目に ENHANCEMENTS がある（赤い枠）](images/preferences_enhancements_item.png)
+   ![Preferences の左の欄を下へ送ったところ。下から 2 番目に ENHANCEMENTS がある（赤い枠）](images/preferences_enhancements_item.png)
 
 3. 右側に「ENHANCEMENTS (BETA)」の一覧が出ます。いちばん上の 2 つに、チェックを入れます
    - **ENABLE ENHANCEMENTS**
    - **EXTERNAL PLUGIN SUPPORT**
 
-![ENHANCEMENTS (BETA) の一覧。ENABLE ENHANCEMENTS と EXTERNAL PLUGIN SUPPORT の 2 つを赤い枠で囲んである](images/enhancements.png)
+   ![ENHANCEMENTS (BETA) の一覧。ENABLE ENHANCEMENTS と EXTERNAL PLUGIN SUPPORT の 2 つを赤い枠で囲んである](images/enhancements.png)
 
 - この項目が見つからないときは、OS が 3.10.1 より古い可能性があります。上の「1.」に戻って版を確かめてください
 - 各項目の右の (i) を押すと、その項目の説明が出ます。EXTERNAL PLUGIN SUPPORT の説明には、次のように書かれています。外部プラグインは「VST2 Plugins」フォルダから読み込まれること。inMusic は試験もサポートもしていないこと。不具合のあるプラグインは MPC を止めることがあること。作業はこまめに保存すること
@@ -168,23 +168,23 @@ MPC の画面では、内蔵ドライブは「User」、SD カードや USB メ�
 1. ドライブを MPC に差します。プラグインが出てこないときは、MPC を再起動します
 2. 本体の **Menu** ボタンを押し、**TRACK MIXER** を押します
 
-![メニューの画面。TRACK MIXER を赤い枠で囲んである](images/menu_track_mixer.png)
+   ![メニューの画面。TRACK MIXER を赤い枠で囲んである](images/menu_track_mixer.png)
 
 3. トラックミキサーが開きます。プラグインを読み込むトラックの名前の所（下の画面では 4 番の「Plugin 001」。白い枠）をダブルタップします。楽器のプラグインは、プラグインのトラックに読み込みます
 
-![トラックミキサー。4 番のトラック Plugin 001 の名前の所を白い枠で囲んである](images/track_mixer.png)
+   ![トラックミキサー。4 番のトラック Plugin 001 の名前の所を白い枠で囲んである](images/track_mixer.png)
 
 4. **TRACK SETTINGS**（トラックの設定）の窓が開きます。**Plugin Settings** の下の **PLUGIN** の欄を押すと、欄に赤い枠が付きます。この欄をダブルタップします
 
-![TRACK SETTINGS の窓。Plugin Settings の下の PLUGIN の欄に赤い枠が付いている](images/track_settings.png)
+   ![TRACK SETTINGS の窓。Plugin Settings の下の PLUGIN の欄に赤い枠が付いている](images/track_settings.png)
 
 5. プラグインの一覧が開きます。**External Plugins** を開くと、作者の名前ごとにプラグインが並んでいます。使うプラグインを選び、**SELECT** を押します
 
-![トラックミキサーから開いたプラグインの一覧。External Plugins → veltrea の中で Khaki Synth が選ばれ、右下の SELECT が押されて明るくなっている](images/track_mixer_plugin_list.png)
+   ![トラックミキサーから開いたプラグインの一覧。External Plugins → veltrea の中で Khaki Synth が選ばれ、右下の SELECT が押されて明るくなっている](images/track_mixer_plugin_list.png)
 
 6. SELECT を押すと、プラグインがトラックに読み込まれ、トラックミキサーの画面に戻ります。戻るのは、TRACK SETTINGS を開く前に選んでいたタブです。VOLUME を選んでいたなら VOLUME の画面に、SENDS なら SENDS の画面に、EFFECTS なら EFFECTS の画面に戻ります。下の画面は、EFFECTS のタブから操作したときのものです
 
-![SELECT を押したあとのトラックミキサー。下のタブは EFFECTS が選ばれている](images/track_mixer_after_select.png)
+   ![SELECT を押したあとのトラックミキサー。下のタブは EFFECTS が選ばれている](images/track_mixer_after_select.png)
 
 エフェクトのプラグインは、トラックのインサート（トラックにエフェクトをかける欄）に読み込みます。同じ **External Plugins** の中から選びます。
 
@@ -192,11 +192,11 @@ MPC の画面では、内蔵ドライブは「User」、SD カードや USB メ�
 
 1. Track View でトラックを選び、プラグインの欄をダブルタップします。下の画面では、4 番目のトラックのプラグインの欄に「Khaki Synth」と出ています
 
-![Track View。4 番目のトラックのプラグインの欄に Khaki Synth が出ている](images/track_view.png)
+   ![Track View。4 番目のトラックのプラグインの欄に Khaki Synth が出ている](images/track_view.png)
 
 2. プラグインの一覧が開きます。**External Plugins** の中から使うプラグインを選んで **SELECT** を押します
 
-![プラグインの一覧。External Plugins → veltrea の中に、Acid Line・FM Bank Player・FM Chip・Khaki Synth が並ぶ](images/plugin_list.png)
+   ![プラグインの一覧。External Plugins → veltrea の中に、Acid Line・FM Bank Player・FM Chip・Khaki Synth が並ぶ](images/plugin_list.png)
 
 ## プラグインが出てこないときに確かめること
 

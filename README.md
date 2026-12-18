@@ -38,15 +38,15 @@ The setting for external plugins arrived in MPC OS 3.10.1. Older versions do not
 1. Press the **Menu** button. The main menu below opens
 2. Tap the **>** mark at the right edge (red frame) to go to the second page of the menu
 
-![The first page of the MPC menu. The > mark at the right edge is framed in red](images/menu_page1.png)
+   ![The first page of the MPC menu. The > mark at the right edge is framed in red](images/menu_page1.png)
 
 3. Tap **PREFERENCES** (the gear icon) in the top row of the second page
 
-![The second page of the MPC menu. PROJECT and PREFERENCES are in the top row](images/menu.png)
+   ![The second page of the MPC menu. PROJECT and PREFERENCES are in the top row](images/menu.png)
 
 4. Preferences opens on the **INFO** tab. The number under "MPC 3 Firmware" is the MPC OS version. Here it is 3.11.0
 
-![The INFO tab in Preferences, showing 3.11.0 under MPC 3 Firmware. The serial number is hidden](images/preferences_info.png)
+   ![The INFO tab in Preferences, showing 3.11.0 under MPC 3 Firmware. The serial number is hidden](images/preferences_info.png)
 
 The **UPDATE** button at the bottom right is used for updating the OS, in the next section.
 
@@ -100,13 +100,13 @@ Source: [Akai Pro MPC Firmware Update Walkthrough (Akai official support)](https
 1. Press the **Menu** button, tap the **>** mark to go to the second page, and tap **PREFERENCES** (as in step 1)
 2. Scroll the left column down until **ENHANCEMENTS** appears, and tap it
 
-![Preferences with the left column scrolled down. ENHANCEMENTS is second from the bottom (red frame)](images/preferences_enhancements_item.png)
+   ![Preferences with the left column scrolled down. ENHANCEMENTS is second from the bottom (red frame)](images/preferences_enhancements_item.png)
 
 3. The "ENHANCEMENTS (BETA)" list appears on the right. Tick the top two:
    - **ENABLE ENHANCEMENTS**
    - **EXTERNAL PLUGIN SUPPORT**
 
-![The ENHANCEMENTS (BETA) list with ENABLE ENHANCEMENTS and EXTERNAL PLUGIN SUPPORT ticked and framed in red](images/enhancements.png)
+   ![The ENHANCEMENTS (BETA) list with ENABLE ENHANCEMENTS and EXTERNAL PLUGIN SUPPORT ticked and framed in red](images/enhancements.png)
 
 - If you cannot find these settings, the MPC OS may be older than 3.10.1. Go back to step 1 and check the version
 - Tap the (i) to the right of an item to read its description. The one for EXTERNAL PLUGIN SUPPORT says that external plugins are loaded from the "VST2 Plugins" folder, that inMusic does not test or support them, that a faulty plugin can freeze the MPC, and that you should save often
@@ -168,23 +168,23 @@ For first-time users, loading from the Track Mixer is probably the easiest way.
 1. Insert the drive in the MPC. If the plugin does not appear, restart the MPC
 2. Press the **Menu** button and tap **TRACK MIXER**
 
-![The menu screen with TRACK MIXER framed in red](images/menu_track_mixer.png)
+   ![The menu screen with TRACK MIXER framed in red](images/menu_track_mixer.png)
 
 3. The Track Mixer opens. Double-tap the name of the track to load the plugin onto (here track 4, "Plugin 001", framed in white). An instrument plugin goes on a plugin track
 
-![The Track Mixer. The name of track 4, Plugin 001, is framed in white](images/track_mixer.png)
+   ![The Track Mixer. The name of track 4, Plugin 001, is framed in white](images/track_mixer.png)
 
 4. The **TRACK SETTINGS** window opens. Tap the **PLUGIN** field under **Plugin Settings**; a red frame appears around it. Double-tap the field
 
-![The TRACK SETTINGS window. The PLUGIN field under Plugin Settings has a red frame](images/track_settings.png)
+   ![The TRACK SETTINGS window. The PLUGIN field under Plugin Settings has a red frame](images/track_settings.png)
 
 5. The plugin list opens. Open **External Plugins**; plugins are grouped by maker. Choose the plugin and tap **SELECT**
 
-![The plugin list opened from the Track Mixer. Khaki Synth is selected under External Plugins → veltrea, and SELECT at the bottom right is lit while pressed](images/track_mixer_plugin_list.png)
+   ![The plugin list opened from the Track Mixer. Khaki Synth is selected under External Plugins → veltrea, and SELECT at the bottom right is lit while pressed](images/track_mixer_plugin_list.png)
 
 6. Tapping SELECT loads the plugin onto the track and returns you to the Track Mixer, on the tab you had open before TRACK SETTINGS: VOLUME, SENDS or EFFECTS. The screen below was reached from the EFFECTS tab
 
-![The Track Mixer after tapping SELECT, with the EFFECTS tab selected](images/track_mixer_after_select.png)
+   ![The Track Mixer after tapping SELECT, with the EFFECTS tab selected](images/track_mixer_after_select.png)
 
 An effect plugin goes in a track's insert slot (where effects are added to a track). Choose it from the same **External Plugins** list.
 
@@ -192,11 +192,11 @@ An effect plugin goes in a track's insert slot (where effects are added to a tra
 
 1. In Track View, select the track and double-tap its plugin field. Below, the plugin field of track 4 shows "Khaki Synth"
 
-![Track View. The plugin field of track 4 shows Khaki Synth](images/track_view.png)
+   ![Track View. The plugin field of track 4 shows Khaki Synth](images/track_view.png)
 
 2. The plugin list opens. Choose the plugin under **External Plugins** and press **SELECT**
 
-![The plugin list. External Plugins → veltrea contains Acid Line, FM Bank Player, FM Chip and Khaki Synth](images/plugin_list.png)
+   ![The plugin list. External Plugins → veltrea contains Acid Line, FM Bank Player, FM Chip and Khaki Synth](images/plugin_list.png)
 
 ## If a plugin does not appear, check these
 

@@ -1,2 +1,7 @@
 title: Getting your MPC ready for external plugins
 description: Setup guide for veltrea's MPC plugins
+brand: MPC Setup Guide
+repo: veltrea/mpc-plugin-setup-guide
+exclude:
+  - DESIGN.md
+  - LICENSE
